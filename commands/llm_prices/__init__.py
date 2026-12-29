@@ -9,7 +9,14 @@ from cachetools import cached, TTLCache
 from decimal import Decimal, ROUND_HALF_UP
 from typing import Dict, Any, List, Tuple, Optional, Union
 from genai_prices import data_snapshot, Usage
-from genai_prices.types import AbstractUsage, CalcPrice, ConditionalPrice, ModelInfo, Provider, ModelPrice, TieredPrices, calc_mtok_price
+from genai_prices.types import AbstractUsage, CalcPrice, ConditionalPrice, ModelInfo, Provider, ModelPrice, TieredPrices
+try:
+    from genai_prices.types import calc_mtok_price
+except ImportError:
+    from genai_prices.types import calc_unit_price
+
+    def calc_mtok_price(price, count, total_input_tokens):
+        return calc_unit_price(price, count, total_input_tokens, per=1_000_000)
 from md2irc import md2irc
 from pyylmao.config import BASE_DIR
 from art import text2art
