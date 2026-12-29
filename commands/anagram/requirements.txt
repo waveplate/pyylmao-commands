@@ -1,2 +1,2 @@
 llm
-# Bundled dependency: anagram_rs
+anagram_rs @ https://github.com/waveplate/anagram-rs/releases/download/v0.1.0/anagram_rs-0.1.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
