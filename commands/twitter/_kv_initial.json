@@ -1,0 +1,37 @@
+{
+  "ansi": {
+    "media": {
+      "blocks": "default",
+      "contrast": 15,
+      "ocr": false,
+      "ocr-unclip-ratio": 1,
+      "render": "irc",
+      "width": 48
+    },
+    "pfp": {
+      "blocks": "default",
+      "contrast": 15,
+      "fix": true,
+      "render": "irc",
+      "width": 10
+    }
+  },
+  "colors": {
+    "date": "14",
+    "likes": "04",
+    "name": "",
+    "replies": "15",
+    "retweets": "09",
+    "text": "",
+    "user": ""
+  },
+  "delay": 0.1,
+  "maxTweetLength": 10000,
+  "symbols": {
+    "likes": "❤️",
+    "replies": "💬",
+    "retweets": "♻️"
+  },
+  "twitPic": true,
+  "wrapLen": 60
+}

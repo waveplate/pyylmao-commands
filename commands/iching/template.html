@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    background: black;
+    color: #aaa;
+    font: 18px monospace;
+    max-width: 650px;
+    margin: 20px auto;
+  }
+  h3 { text-align: center; color: #EEEEEE; }
+  table { border-spacing: 0 12px; }
+  td { vertical-align: top; }
+  td:first-child {
+    white-space: pre;
+    line-height: 1;
+    padding-right: 12px;
+  }
+  strong { color: #FFF; }
+  div { border: 1px solid #AAAAAA; padding: 6px; }
+  .meditation { text-align: center; color: #f3ff87; }
+  .stalks { text-align: left; color: #111;}
+  .hexagram { color: #FFF; }
+  .interpretation { border: 10px solid #00434f; padding: 0px; color: #CCC; background-color: #222; }
+  .interpretation b { color: #FFFFFF; }
+</style>
+</head>
+<body>
+<p class="meditation"><i>$MEDITATION_LINE</i></p>
+<table>
+$HEX1_ROW
+<tr><td></td><td></td></tr>
+$HEX2_ROW
+</table>
+<br />
+<div class="interpretation"><i>$INTERPRETATION<i></div>
+<p class="stalks">$STALKS</p>
+</body>
+</html>

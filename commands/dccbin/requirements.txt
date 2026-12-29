@@ -1,0 +1,4 @@
+filetype
+llm
+puremagic
+python-magic

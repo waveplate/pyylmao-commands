@@ -1,0 +1,76 @@
+{
+  "_colours": {
+    "anthropic": 45,
+    "default": 87,
+    "google": 59,
+    "mistralai": 78,
+    "openai": 11,
+    "x-ai": 40
+  },
+  "_overrides": {
+    "_default": {
+      "system": [
+        "Be concise; answer simple questions with simple answers."
+      ]
+    }
+  },
+  "md2irc": {
+    "syntax": {
+      "background_color": "#222222",
+      "padding": "1,1"
+    },
+    "use_figlet": false,
+    "table_wrap": true,
+    "inline_code_suffix": "\u000311",
+    "inline_code_fg": "10",
+    "inline_code_bg": "",
+    "h1_font": "mini",
+    "term_width": 80,
+    "table_max_width": 80,
+    "inline_code_prefix": "\u000310",
+    "text_fg": 87
+  },
+  "tools": {
+    "cancel": false,
+    "decision_model": "typesafe/jev-1.13-20260917",
+    "decision_threshold": 0.5,
+    "loggingh": true,
+    "max_bytes": 256000,
+    "max_tokens": 8192,
+    "max_input": 262144,
+    "max_completion": 32768,
+    "max_spend": 1.0,
+    "max_chain": 32,
+    "max_time": 0,
+    "persist": 300,
+    "prefix": "@@",
+    "log": {
+      "call": false,
+      "args": false,
+      "result": false,
+      "timing": false,
+      "stats": false
+    },
+    "decision_tools": [],
+    "decision_tools_defaults": [
+      "save_artifact",
+      "read_artifact",
+      "view_image",
+      "list_available_tools",
+      "enable_tools"
+    ]
+  },
+  "limits": {
+    "mtok_price": {
+      "input": 1.0,
+      "completion": 2.0
+    }
+  },
+  "show_billing": 0.0,
+  "timezone": "UTC",
+  "base_url": "",
+  "www_root": "",
+  "history_len": 5,
+  "history_cutoff": 0,
+  "wrap_width": 100
+}

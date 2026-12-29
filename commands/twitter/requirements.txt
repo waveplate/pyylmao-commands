@@ -1,0 +1,4 @@
+jsonpath-ng
+llm
+requests
+# Bundled dependency: img2irc

@@ -1,0 +1,21 @@
+{
+  "default_model": "small",
+  "models": {
+    "small": {
+      "model": "openrouter/openai/gpt-oss-20b:floor",
+      "description": "Small model for extraction, summaries, rewriting, and other focused text tasks"
+    },
+    "fast": {
+      "model": "openrouter/deepseek/deepseek-v4-flash:floor",
+      "description": "General reasoning, coding, and tasks that need selected bot tools"
+    }
+  },
+  "allowed_tools": null,
+  "max_tokens": 2048,
+  "max_input": 32768,
+  "max_completion": 8192,
+  "max_spend": 0.25,
+  "max_chain": 8,
+  "max_request_bytes": 128000,
+  "max_output_bytes": 64000
+}

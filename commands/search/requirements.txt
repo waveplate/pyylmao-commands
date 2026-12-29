@@ -1,0 +1,8 @@
+ddgs
+llm
+numpy
+openai
+pypdf
+requests
+trafilatura
+urllib3

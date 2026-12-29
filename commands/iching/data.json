@@ -1,0 +1,322 @@
+[
+  {
+    "number": 1,
+    "name": "The Creative",
+    "description": "A surge of creative strength favors bold beginnings, purposeful action, and steadfast integrity."
+  },
+  {
+    "number": 2,
+    "name": "The Receptive",
+    "description": "Progress comes through patience, openness, cooperation, and supporting the natural course of events."
+  },
+  {
+    "number": 3,
+    "name": "Difficulty at the Beginning",
+    "description": "New ventures begin amid confusion. Build foundations, accept help, and persist without rushing."
+  },
+  {
+    "number": 4,
+    "name": "Youthful Folly",
+    "description": "Inexperience calls for humility, honest questions, and willingness to learn from wise guidance."
+  },
+  {
+    "number": 5,
+    "name": "Waiting",
+    "description": "Conditions are not ready. Prepare yourself, remain confident, and let the right moment arrive."
+  },
+  {
+    "number": 6,
+    "name": "Conflict",
+    "description": "Disagreement threatens progress. Seek compromise, impartial advice, and a peaceful resolution over victory."
+  },
+  {
+    "number": 7,
+    "name": "The Army",
+    "description": "Success requires discipline, shared purpose, capable leadership, and responsible use of collective strength."
+  },
+  {
+    "number": 8,
+    "name": "Holding Together",
+    "description": "Find trustworthy allies and strengthen bonds through sincerity, mutual support, and common purpose."
+  },
+  {
+    "number": 9,
+    "name": "The Taming Power of the Small",
+    "description": "Gentle influence and small adjustments achieve more than force. Build momentum patiently."
+  },
+  {
+    "number": 10,
+    "name": "Treading",
+    "description": "Move carefully through delicate circumstances. Respect, self-control, and proper conduct keep danger at bay."
+  },
+  {
+    "number": 11,
+    "name": "Peace",
+    "description": "Harmony and cooperation create favorable conditions. Use this period of balance to nurture growth."
+  },
+  {
+    "number": 12,
+    "name": "Standstill",
+    "description": "Progress stalls when forces disconnect. Preserve your principles and wait for circumstances to change."
+  },
+  {
+    "number": 13,
+    "name": "Fellowship with Others",
+    "description": "Open cooperation and shared ideals unite people. Work beyond narrow loyalties toward common goals."
+  },
+  {
+    "number": 14,
+    "name": "Possession in Great Measure",
+    "description": "Abundance brings opportunity and responsibility. Share success generously and lead without arrogance."
+  },
+  {
+    "number": 15,
+    "name": "Modesty",
+    "description": "Humility, fairness, and restraint create lasting respect. Quiet confidence achieves more than self-importance."
+  },
+  {
+    "number": 16,
+    "name": "Enthusiasm",
+    "description": "Inspiration can mobilize others. Channel excitement into preparation, meaningful action, and realistic plans."
+  },
+  {
+    "number": 17,
+    "name": "Following",
+    "description": "Adapt to changing conditions and follow worthy examples without surrendering your judgment."
+  },
+  {
+    "number": 18,
+    "name": "Work on What Has Been Spoiled",
+    "description": "Neglected problems need attention. Confront past mistakes and repair their underlying causes."
+  },
+  {
+    "number": 19,
+    "name": "Approach",
+    "description": "Opportunity draws near. Offer guidance and encouragement while preparing for inevitable changes."
+  },
+  {
+    "number": 20,
+    "name": "Contemplation",
+    "description": "Step back and observe the larger picture. Reflection reveals what action alone cannot."
+  },
+  {
+    "number": 21,
+    "name": "Biting Through",
+    "description": "An obstacle demands decisive, fair action. Address wrongdoing or confusion directly to restore order."
+  },
+  {
+    "number": 22,
+    "name": "Grace",
+    "description": "Beauty and presentation have value, but genuine substance matters more than appearances."
+  },
+  {
+    "number": 23,
+    "name": "Splitting Apart",
+    "description": "Weak foundations are collapsing. Release what cannot endure and protect what remains sound."
+  },
+  {
+    "number": 24,
+    "name": "Return",
+    "description": "A new cycle begins after decline. Welcome renewal through small, steady steps."
+  },
+  {
+    "number": 25,
+    "name": "Innocence",
+    "description": "Act naturally and sincerely, free from manipulation or hidden motives. Integrity protects your path."
+  },
+  {
+    "number": 26,
+    "name": "The Taming Power of the Great",
+    "description": "Great potential requires restraint. Gather knowledge, strengthen character, and prepare before acting."
+  },
+  {
+    "number": 27,
+    "name": "Nourishment",
+    "description": "Consider what sustains your body, mind, and relationships. Choose carefully what you consume and provide."
+  },
+  {
+    "number": 28,
+    "name": "Preponderance of the Great",
+    "description": "Excessive pressure threatens stability. Take exceptional but thoughtful action to prevent collapse."
+  },
+  {
+    "number": 29,
+    "name": "The Abysmal",
+    "description": "Repeated danger tests your resolve. Stay truthful, calm, and adaptable while navigating uncertainty."
+  },
+  {
+    "number": 30,
+    "name": "The Clinging",
+    "description": "Clarity grows through dedication to worthy principles. Cultivate awareness and avoid unhealthy dependence."
+  },
+  {
+    "number": 31,
+    "name": "Influence",
+    "description": "Mutual attraction and subtle influence foster connection. Respond sensitively rather than forcing an outcome."
+  },
+  {
+    "number": 32,
+    "name": "Duration",
+    "description": "Lasting success comes from consistency, loyalty, and adapting without abandoning your core commitments."
+  },
+  {
+    "number": 33,
+    "name": "Retreat",
+    "description": "Strategic withdrawal preserves strength. Step away from unfavorable struggles without bitterness or shame."
+  },
+  {
+    "number": 34,
+    "name": "The Power of the Great",
+    "description": "You possess considerable strength. Exercise it with discipline, justice, and restraint."
+  },
+  {
+    "number": 35,
+    "name": "Progress",
+    "description": "Recognition and advancement are possible. Move forward openly and use success to benefit others."
+  },
+  {
+    "number": 36,
+    "name": "Darkening of the Light",
+    "description": "Hostile circumstances obscure your gifts. Protect your inner clarity and act with discretion."
+  },
+  {
+    "number": 37,
+    "name": "The Family",
+    "description": "Healthy relationships depend on clear responsibilities, mutual care, and consistent conduct."
+  },
+  {
+    "number": 38,
+    "name": "Opposition",
+    "description": "Differences cause separation. Respect contrasting perspectives and seek agreement on practical, smaller matters."
+  },
+  {
+    "number": 39,
+    "name": "Obstruction",
+    "description": "The direct route is blocked. Reconsider your approach, seek help, and cultivate patience."
+  },
+  {
+    "number": 40,
+    "name": "Deliverance",
+    "description": "A difficult period loosens its grip. Resolve lingering issues, forgive, and move forward."
+  },
+  {
+    "number": 41,
+    "name": "Decrease",
+    "description": "Voluntary simplification restores balance. Give up excess to strengthen what truly matters."
+  },
+  {
+    "number": 42,
+    "name": "Increase",
+    "description": "Growth and opportunity favor generous action. Invest your gains in collective well-being."
+  },
+  {
+    "number": 43,
+    "name": "Breakthrough",
+    "description": "A decisive moment calls for clear truth and firm resolve, not aggression."
+  },
+  {
+    "number": 44,
+    "name": "Coming to Meet",
+    "description": "A powerful new influence appears unexpectedly. Recognize its potential and establish sensible boundaries."
+  },
+  {
+    "number": 45,
+    "name": "Gathering Together",
+    "description": "People unite around a shared purpose. Strengthen community with sincerity, preparation, and responsible leadership."
+  },
+  {
+    "number": 46,
+    "name": "Pushing Upward",
+    "description": "Steady effort produces gradual advancement. Accept guidance and keep moving one step at a time."
+  },
+  {
+    "number": 47,
+    "name": "Oppression",
+    "description": "Pressure and exhaustion restrict your choices. Preserve inner strength and let actions demonstrate integrity."
+  },
+  {
+    "number": 48,
+    "name": "The Well",
+    "description": "Enduring resources sustain everyone. Maintain the foundations of community and share their benefits."
+  },
+  {
+    "number": 49,
+    "name": "Revolution",
+    "description": "Outdated structures must change. Prepare carefully, choose the right moment, and earn trust."
+  },
+  {
+    "number": 50,
+    "name": "The Cauldron",
+    "description": "Transformation refines raw potential into lasting value. Nourish wisdom, culture, and shared purpose."
+  },
+  {
+    "number": 51,
+    "name": "The Arousing",
+    "description": "Unexpected shocks awaken awareness. Remain composed, learn quickly, and regain your footing."
+  },
+  {
+    "number": 52,
+    "name": "Keeping Still",
+    "description": "Pause unnecessary activity. Inner calm and self-discipline bring clarity amid external motion."
+  },
+  {
+    "number": 53,
+    "name": "Development",
+    "description": "Meaningful progress unfolds gradually. Patience, reliability, and steady commitment build lasting results."
+  },
+  {
+    "number": 54,
+    "name": "The Marrying Maiden",
+    "description": "Unequal or uncertain relationships demand discretion. Understand your position and avoid impulsive commitments."
+  },
+  {
+    "number": 55,
+    "name": "Abundance",
+    "description": "A moment of fullness brings opportunity. Act wisely and appreciate success without clinging to it."
+  },
+  {
+    "number": 56,
+    "name": "The Wanderer",
+    "description": "In unfamiliar territory, remain adaptable, courteous, and modest. Travel lightly and avoid needless entanglements."
+  },
+  {
+    "number": 57,
+    "name": "The Gentle",
+    "description": "Persistent, subtle influence penetrates resistance. Advance through flexibility, clear purpose, and gentle repetition."
+  },
+  {
+    "number": 58,
+    "name": "The Joyous",
+    "description": "Shared joy and sincere conversation strengthen relationships. Encourage others without becoming superficial."
+  },
+  {
+    "number": 59,
+    "name": "Dispersion",
+    "description": "Barriers dissolve when people reconnect. Clear misunderstandings and restore unity through shared purpose."
+  },
+  {
+    "number": 60,
+    "name": "Limitation",
+    "description": "Wise boundaries and moderation create freedom. Avoid both excess and overly harsh restrictions."
+  },
+  {
+    "number": 61,
+    "name": "Inner Truth",
+    "description": "Deep sincerity inspires trust. Align your words, intentions, and actions to reach others."
+  },
+  {
+    "number": 62,
+    "name": "Preponderance of the Small",
+    "description": "Small details require care. Favor modest actions and humility over grand ambitions."
+  },
+  {
+    "number": 63,
+    "name": "After Completion",
+    "description": "A goal is achieved, but success remains fragile. Stay vigilant and maintain balance."
+  },
+  {
+    "number": 64,
+    "name": "Before Completion",
+    "description": "The destination is close but not reached. Stay attentive and finish each step carefully."
+  }
+]

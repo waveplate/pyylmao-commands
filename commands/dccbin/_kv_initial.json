@@ -1,0 +1,11 @@
+{
+  "web_root": "/tmp/pyylmao_dcc_uploads",
+  "max_file_size": 31457280,
+  "file_retention_length": 86400,
+  "allowed_mimetypes": [
+    "image/*",
+    "video/*"
+  ],
+  "connection_timeout": 60,
+  "uploads": []
+}

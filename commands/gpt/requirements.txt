@@ -1,0 +1,9 @@
+aiohttp
+art
+durations
+flatten-dict
+genai-prices
+llm
+pydantic
+pydash
+regex
