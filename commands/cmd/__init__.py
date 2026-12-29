@@ -174,7 +174,7 @@ class CmdTools(llm.Toolbox):
         a commands.<name> prefix, list paths for literal keys, and .expect(type)
         after get for typed values. _kv_initial.json seeds missing values.
         For multiline sends use pyylmao.routing.send_message. For IRC formatting
-        use pyylmao.helpers.md2irc(..., output_fn=print) or Console(irc=True).render_irc.
+        use md2irc.md2irc(..., output_fn=print) or Console(irc=True).render_irc.
         For image art import img2irc from ..img2irc and pass render="irc".
         Use pyylmao.chat_history for the chat archive.
         """

@@ -1,7 +1,7 @@
 import llm
 
 import urbandictionary as ud
-from pyylmao.helpers import md2irc
+from md2irc import md2irc
 from pyylmao.kv.backends.sqlite import KvContext
 import textwrap
 import re

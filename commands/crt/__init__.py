@@ -6,7 +6,7 @@ import time
 import requests
 import traceback
 from pyylmao.config import BASE_DIR
-from pyylmao.helpers import md2irc
+from md2irc import md2irc
 from pyylmao.kv import KvContext
 
 API_URL = "https://api.certspotter.com/v1/issuances"

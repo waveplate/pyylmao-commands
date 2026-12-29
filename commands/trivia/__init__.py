@@ -6,7 +6,7 @@ import random
 import hashlib
 import llm
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.helpers import md2irc
+from md2irc import md2irc
 
 categories = [
     "animals", "brain-teasers", "celebrities", "entertainment",

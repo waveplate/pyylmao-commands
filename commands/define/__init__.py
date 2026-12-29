@@ -1,7 +1,7 @@
 import llm
 
 import requests
-from pyylmao.helpers import md2irc
+from md2irc import md2irc
 
 class Command(llm.Toolbox):
     class_name = "Command"

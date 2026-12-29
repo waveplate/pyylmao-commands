@@ -10,7 +10,7 @@ from decimal import Decimal, ROUND_HALF_UP
 from typing import Dict, Any, List, Tuple, Optional, Union
 from genai_prices import data_snapshot, Usage
 from genai_prices.types import AbstractUsage, CalcPrice, ConditionalPrice, ModelInfo, Provider, ModelPrice, TieredPrices, calc_mtok_price
-from pyylmao.helpers import md2irc
+from md2irc import md2irc
 from pyylmao.config import BASE_DIR
 from art import text2art
 import time  # Add this import for timestamp handling

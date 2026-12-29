@@ -28,8 +28,8 @@ from llm.models import Model
 from pydantic import BaseModel
 from pyylmao.acl import Role
 from pyylmao.chat_history import ChatMessage, get_chat_history_store
-from pyylmao.helpers import md2irc
-from pyylmao.helpers.md2irc import visible_width
+from md2irc import md2irc
+from md2irc import visible_width
 from pyylmao.kv.backends.sqlite import KvContext
 
 logger = logging.getLogger(__name__)
