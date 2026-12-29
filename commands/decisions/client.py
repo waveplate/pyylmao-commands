@@ -13,7 +13,7 @@ import llm
 
 from pyylmao.config import BASE_DIR
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.llm_usage import (
+from ..llm_usage import (
     begin_scope,
     end_scope,
     ensure_budget_available,

@@ -78,5 +78,5 @@ inference surcharge is preserved; decisions retain their exact reported cost.
 A failed request without usage is recorded with an unknown cost. Unavailable
 usage is excluded from token and spend totals.
 
-Other commands can use `pyylmao.llm_usage.begin_scope` / `end_scope` in a
+Other commands can use `commands.llm_usage.begin_scope` / `end_scope` in a
 `try` / `finally` to correlate their decision and delegated calls.

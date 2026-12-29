@@ -6,7 +6,7 @@ from threading import Lock
 
 import llm
 from pyylmao.acl import acl_manager
-from pyylmao.llm_usage import current_scope
+from ..llm_usage import current_scope
 from pyylmao.utils import (
     ensure_packages,
     git_commit_command,

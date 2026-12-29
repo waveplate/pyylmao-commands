@@ -10,7 +10,7 @@ import llm
 from pyylmao.acl import acl_manager
 from pyylmao.config import BASE_DIR
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.llm_usage import current_scope, parse_duration
+from ..llm_usage import current_scope, parse_duration
 
 from .common import irc_print, mk_download_link
 from .media import IMAGE_TYPES, attachment_error

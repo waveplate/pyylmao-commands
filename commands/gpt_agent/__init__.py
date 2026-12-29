@@ -6,7 +6,7 @@ prompt. Models, the tool allowlist, and limits live under ``commands.gpt_agent``
 in KV. See ``README.md`` for the settings.
 
 Python callers that request tools must have a caller identity in an
-active ``pyylmao.llm_usage`` scope. Open it with ``begin_scope(..., user=user)``
+active ``commands.llm_usage`` scope. Open it with ``begin_scope(..., user=user)``
 and close it with ``end_scope(token)`` in a ``finally`` block.
 """
 
@@ -19,7 +19,7 @@ import llm
 
 from pyylmao.acl import acl_manager
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.llm_usage import (
+from ..llm_usage import (
     begin_scope, current_scope, end_scope, ensure_budget_available, record_auxiliary_usage,
 )
 
@@ -73,7 +73,7 @@ def _selected_tools(names, user, cfg):
     if not names:
         return []
     if user is None:
-        raise ValueError('Subagent tools require a caller identity from pyylmao.llm_usage.begin_scope')
+        raise ValueError('Subagent tools require a caller identity from commands.llm_usage.begin_scope')
     if not isinstance(names, list) or not all(isinstance(name, str) and name for name in names):
         raise ValueError('tool_names must be a list of registered tool names')
     allowed = cfg.get('allowed_tools', default=None).expect()

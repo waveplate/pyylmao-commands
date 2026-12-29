@@ -10,7 +10,7 @@ from llm import CancelToolCall, Tool, ToolCall, ToolResult
 from llm.models import Prompt, Response, _chain_for_tool_results
 from llm.parts import Message, TextPart
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.llm_usage import current_scope, ensure_budget_available
+from ..llm_usage import current_scope, ensure_budget_available
 
 from . import injection
 from .billing import InvocationBudget, budget_text

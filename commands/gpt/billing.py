@@ -10,7 +10,7 @@ from art import text2art
 from flatten_dict import flatten
 from llm import Response
 from pyylmao.kv.backends.sqlite import KvContext
-from pyylmao.llm_usage import current_scope, log_billing_entry
+from ..llm_usage import current_scope, log_billing_entry
 
 from .common import PyyModelPrice, _proc_elapsed
 
